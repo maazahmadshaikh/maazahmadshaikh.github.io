@@ -44,7 +44,7 @@ Edit `index.md` to add:
 <li><i class="fas fa-file-alt"></i> Pending - Uppsala University postdoc application for Zangskari Gesar epic annotation project
 </li>
 
-<li><i class="fas fa-briefcase"></i> 2024-2025 - Hindi localization work for Google's Gemini AI model
+<li><i class="fas fa-briefcase"></i> July 2025 - Began freelance Hindi linguist work with SIDE Global
 </li>
 ```
 
@@ -99,7 +99,7 @@ git checkout [previous-commit-hash]
 
 For our next chat, you might want to:
 1. Get help converting the remaining research pages
-2. Add more recent highlights (Uppsala, Gemini work, etc.)
+2. Add more recent highlights (Uppsala, freelance work, etc.)
 3. Restructure any sections you'd like to change
 4. Add new sections (Teaching? Fieldwork? Blog?)
 
