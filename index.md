@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Maaz Ahmad Shaikh
-cv_date: "09/2026"
+cv_date: "12/2026"
 ---
 
 <div class="col-md-12 mb-5 active" id="aboutContent">
@@ -62,7 +62,7 @@ revise-and-resubmit decision from <em>Language Documentation and Description</em
 
 <li>
 <i class="fas fa-briefcase"></i>
-July 2025 – Began freelance Hindi localization work for AI training data through SIDE Global.
+July 2025 – Began freelance Hindi linguist work with SIDE Global.
 </li>
 
 <li>
